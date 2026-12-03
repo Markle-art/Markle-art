@@ -86,7 +86,7 @@ Mission:
 <img src="https://techstack-generator.vercel.app/restapi-icon.svg" width="55">
 <br><b>REST APIs</b>
 </td><td align="center" width="25%">
-<img src="https://techstack-generator.vercel.app/github-icon.svg" width="55">
+<img src="https://skillicons.dev/icons?i=github" width="55">
 <br><b>GitHub</b>
 </td><td align="center" width="25%">
 <img src="https://skillicons.dev/icons?i=github" width="55">
