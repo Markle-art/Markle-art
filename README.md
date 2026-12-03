@@ -71,7 +71,7 @@ Mission:
 <img src="https://techstack-generator.vercel.app/csharp-icon.svg" width="55">
 <br><b>C#</b>
 </td></tr><tr><td align="center" width="25%">
-<img src="https://techstack-generator.vercel.app/cpp-icon.svg" width="55">
+<img src="https://skillicons.dev/icons?i=cpp" width="55">
 <br><b>C++</b>
 </td><td align="center" width="25%">
 <img src="https://skillicons.dev/icons?i=cpp" width="55">
