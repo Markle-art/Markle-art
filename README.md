@@ -74,7 +74,7 @@ Mission:
 <img src="https://skillicons.dev/icons?i=cpp" width="55">
 <br><b>C++</b>
 </td><td align="center" width="25%">
-<img src="https://skillicons.dev/icons?i=cpp" width="55">
+<img src="https://skillicons.dev/icons?i=react" width="55">
 <br><b>React</b>
 </td><td align="center" width="25%">
 <img src="https://techstack-generator.vercel.app/django-icon.svg" width="55">
