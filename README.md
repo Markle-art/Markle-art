@@ -145,9 +145,8 @@ Mission:
   
 <td width="50%">
 
-### ✦ Northstar Support Deflection
-Customer-support MVP for handling order-status and stock-availability requests with intelligent fallback.
-
+### ✦ Solana & Rust
+Exploring blockchain development, Rust programming, ownership, borrowing, and Solana fundamentals.
 <sub>Web Development · Product Engineering · UX</sub>
 
 </td>
@@ -156,8 +155,8 @@ Customer-support MVP for handling order-status and stock-availability requests w
 <tr>
 <td width="50%">
 
-### ✦ AI Safari 
-Applied AI project focused on building practical, user-centered solutions with measurable impact.
+### ✦ AfterCode
+Building practical software solutions and exploring modern development workflows.
 
 <sub>AI · Research · Software Development</sub>
 
