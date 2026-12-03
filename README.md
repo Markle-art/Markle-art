@@ -74,7 +74,7 @@ Mission:
 <img src="https://techstack-generator.vercel.app/cpp-icon.svg" width="55">
 <br><b>C++</b>
 </td><td align="center" width="25%">
-<img src="https://camo.githubusercontent.com/afdf5a3b933086604f6acf89a8fa2a321aaa6d912919c573f87545587a59333f/68747470733a2f2f74656368737461636b2d67656e657261746f722e76657263656c2e6170702f72656163742d69636f6e2e737667" width="55">
+<img src="https://skillicons.dev/icons?i=cpp" width="55">
 <br><b>React</b>
 </td><td align="center" width="25%">
 <img src="https://techstack-generator.vercel.app/django-icon.svg" width="55">
